@@ -1,4 +1,4 @@
-load("//tensorflow_model_optimization:tensorflow_model_optimization.bzl", "pytype_strict_library")
+# Placeholder: load py_library
 
 package(
     default_applicable_licenses = ["//tensorflow_model_optimization:license"],
@@ -9,9 +9,10 @@ package(
 
 licenses(["notice"])
 
-pytype_strict_library(
+py_library(
     name = "optimize",
     srcs = ["optimize.py"],
+    # type_checking = True,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",

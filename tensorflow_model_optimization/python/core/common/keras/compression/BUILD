@@ -1,4 +1,5 @@
-load("//tensorflow_model_optimization:tensorflow_model_optimization.bzl", "pytype_strict_library", "pytype_strict_test")
+# Placeholder: load py_library
+# Placeholder: load py_test
 
 package(
     default_applicable_licenses = ["//tensorflow_model_optimization:license"],
@@ -6,9 +7,10 @@ package(
 
 licenses(["notice"])
 
-pytype_strict_library(
+py_library(
     name = "algorithm",
     srcs = ["algorithm.py"],
+    # type_checking = True,
     visibility = ["//visibility:public"],
     deps = [
         # tensorflow dep1,
@@ -17,19 +19,21 @@ pytype_strict_library(
     ],
 )
 
-pytype_strict_library(
+py_library(
     name = "schedules",
     srcs = ["schedules.py"],
+    # type_checking = True,
     deps = [
         # tensorflow dep1,
     ],
 )
 
-pytype_strict_test(
+py_test(
     name = "schedules_test",
     srcs = [
         "schedules_test.py",
     ],
+    # type_checking = True,
     deps = [
         ":schedules",
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
