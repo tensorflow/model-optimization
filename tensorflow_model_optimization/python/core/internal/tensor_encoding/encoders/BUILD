@@ -14,6 +14,7 @@ py_library(
     name = "encoders",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":common_encoders",
@@ -24,6 +25,7 @@ py_library(
     name = "common_encoders",
     srcs = ["common_encoders.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/internal/tensor_encoding/core:core_encoder",
@@ -37,6 +39,7 @@ py_test(
     name = "common_encoders_test",
     size = "small",
     srcs = ["common_encoders_test.py"],
+    # type_checking = False,
     deps = [
         ":common_encoders",
         # absl/testing:parameterized dep1,

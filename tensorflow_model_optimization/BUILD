@@ -28,6 +28,7 @@ py_library(
     name = "tensorflow_model_optimization",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # distutils dep1,
         "//tensorflow_model_optimization/python",  # buildcleaner: keep
@@ -39,6 +40,7 @@ py_library(
 py_binary(
     name = "build_docs",
     srcs = ["build_docs.py"],
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,

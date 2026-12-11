@@ -16,6 +16,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":cluster",  # buildcleaner: keep
         ":clustering_callbacks",  # buildcleaner: keep
@@ -27,6 +28,7 @@ py_library(
     name = "cluster",
     srcs = ["cluster.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster_config",
@@ -41,6 +43,7 @@ py_library(
     name = "cluster_config",
     srcs = ["cluster_config.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
 )
 
@@ -48,6 +51,7 @@ py_library(
     name = "clustering_registry",
     srcs = ["clustering_registry.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":clusterable_layer",
@@ -61,6 +65,7 @@ py_library(
     name = "clusterable_layer",
     srcs = ["clusterable_layer.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
@@ -71,6 +76,7 @@ py_library(
     name = "clustering_centroids",
     srcs = ["clustering_centroids.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster_config",
@@ -85,6 +91,7 @@ py_library(
     name = "cluster_wrapper",
     srcs = ["cluster_wrapper.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster_config",
@@ -100,6 +107,7 @@ py_library(
     name = "clustering_algorithm",
     srcs = ["clustering_algorithm.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
@@ -112,6 +120,7 @@ py_library(
     name = "clustering_callbacks",
     srcs = ["clustering_callbacks.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # tensorflow dep1,
@@ -124,6 +133,7 @@ py_test(
     size = "medium",
     srcs = ["cluster_test.py"],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",
@@ -143,6 +153,7 @@ py_test(
     name = "clustering_centroids_test",
     size = "medium",
     srcs = ["clustering_centroids_test.py"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster_config",
@@ -159,6 +170,7 @@ py_test(
     name = "cluster_wrapper_test",
     size = "medium",
     srcs = ["cluster_wrapper_test.py"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",
@@ -176,6 +188,7 @@ py_test(
     name = "clustering_registry_test",
     size = "medium",
     srcs = ["clustering_registry_test.py"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster_config",
@@ -193,6 +206,7 @@ py_test(
     size = "medium",
     srcs = ["cluster_integration_test.py"],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",
@@ -209,6 +223,7 @@ py_test(
 py_test(
     name = "cluster_distributed_test",
     srcs = ["cluster_distributed_test.py"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",
@@ -228,6 +243,7 @@ py_test(
     name = "mnist_clusterable_layer_test",
     srcs = ["mnist_clusterable_layer_test.py"],
     tags = ["requires-net:external"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",
@@ -244,6 +260,7 @@ py_test(
     name = "mnist_clustering_test",
     srcs = ["mnist_clustering_test.py"],
     tags = ["requires-net:external"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":cluster",

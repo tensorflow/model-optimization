@@ -31,6 +31,7 @@ py_library(
         "sparsity/keras/__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         "//tensorflow_model_optimization/python/core/clustering/keras:cluster",
         "//tensorflow_model_optimization/python/core/clustering/keras:cluster_config",

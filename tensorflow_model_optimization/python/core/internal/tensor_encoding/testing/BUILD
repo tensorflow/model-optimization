@@ -14,6 +14,7 @@ py_library(
     name = "testing",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":test_utils",
@@ -24,6 +25,7 @@ py_library(
     name = "test_utils",
     srcs = ["test_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # absl/testing:parameterized dep1,
         # numpy dep1,
@@ -38,6 +40,7 @@ py_test(
     name = "test_utils_test",
     size = "medium",
     srcs = ["test_utils_test.py"],
+    # type_checking = False,
     deps = [
         ":test_utils",
         # absl/testing:parameterized dep1,

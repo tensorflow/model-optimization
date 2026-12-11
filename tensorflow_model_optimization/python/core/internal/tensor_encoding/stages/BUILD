@@ -14,6 +14,7 @@ py_library(
     name = "stages",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":stages_impl",
@@ -25,6 +26,7 @@ py_library(
     name = "stages_impl",
     srcs = ["stages_impl.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # numpy dep1,
         # tensorflow dep1,
@@ -37,6 +39,7 @@ py_test(
     name = "stages_impl_test",
     size = "medium",
     srcs = ["stages_impl_test.py"],
+    # type_checking = False,
     deps = [
         ":stages_impl",
         # absl/testing:parameterized dep1,
