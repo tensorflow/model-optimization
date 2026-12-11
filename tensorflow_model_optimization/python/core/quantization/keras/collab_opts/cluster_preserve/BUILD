@@ -16,6 +16,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":default_8bit_cluster_preserve_quantize_scheme",  # buildcleaner: keep
     ],
@@ -27,6 +28,7 @@ py_library(
         "cluster_utils.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
@@ -39,6 +41,7 @@ py_library(
         "cluster_preserve_quantize_registry.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":cluster_utils",
         # tensorflow dep1,
@@ -58,6 +61,7 @@ py_test(
         "cluster_preserve_quantize_registry_test.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:private"],
     deps = [
         ":cluster_preserve_quantize_registry",
@@ -78,6 +82,7 @@ py_test(
     ],
     # strict_deps = False,
     tags = ["requires-net:external"],
+    # type_checking = False,
     visibility = ["//visibility:private"],
     deps = [
         ":default_8bit_cluster_preserve_quantize_scheme",
@@ -97,6 +102,7 @@ py_library(
         "default_8bit_cluster_preserve_quantize_scheme.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":cluster_preserve_quantize_registry",
         "//tensorflow_model_optimization/python/core/quantization/keras/default_8bit:default_8bit_quantize_scheme",
@@ -109,6 +115,7 @@ py_test(
         "cluster_preserve_integration_test.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:private"],
     deps = [
         ":default_8bit_cluster_preserve_quantize_scheme",

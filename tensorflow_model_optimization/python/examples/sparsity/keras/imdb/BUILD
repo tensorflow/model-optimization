@@ -17,6 +17,7 @@ py_binary(
     srcs = [
         "imdb_lstm.py",
     ],
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # numpy dep1,

@@ -15,6 +15,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [],
 )
 
@@ -22,6 +23,7 @@ py_library(
     name = "conv_batchnorm_test_utils",
     srcs = ["conv_batchnorm_test_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
@@ -32,6 +34,7 @@ py_library(
     name = "dense_batchnorm_test_utils",
     srcs = ["dense_batchnorm_test_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",

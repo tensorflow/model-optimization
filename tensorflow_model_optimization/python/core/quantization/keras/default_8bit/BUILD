@@ -16,6 +16,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [],
 )
 
@@ -25,6 +26,7 @@ py_library(
         "default_8bit_quantizers.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
@@ -39,6 +41,7 @@ py_test(
         "default_8bit_quantizers_test.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         ":default_8bit_quantizers",
         # absl/testing:parameterized dep1,
@@ -54,6 +57,7 @@ py_library(
         "default_8bit_quantize_configs.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         "//tensorflow_model_optimization/python/core/quantization/keras:quantize_config",
         "//tensorflow_model_optimization/python/core/quantization/keras:quantizers",
@@ -66,6 +70,7 @@ py_library(
         "default_8bit_quantize_registry.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
@@ -84,6 +89,7 @@ py_test(
         "default_8bit_quantize_registry_test.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         ":default_8bit_quantize_registry",
         # absl/testing:parameterized dep1,
@@ -102,6 +108,7 @@ py_library(
         "default_8bit_transforms.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         # numpy dep1,
         # tensorflow dep1,
@@ -121,6 +128,7 @@ py_test(
     srcs = [
         "default_8bit_transforms_test.py",
     ],
+    # type_checking = False,
     deps = [
         ":default_8bit_quantize_configs",
         ":default_8bit_quantize_registry",
@@ -145,6 +153,7 @@ py_library(
         "default_8bit_quantize_layout_transform.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":default_8bit_transforms",
         # tensorflow dep1,
@@ -160,6 +169,7 @@ py_test(
     size = "large",
     srcs = ["quantize_numerical_test.py"],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         # absl/testing:parameterized dep1,
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
@@ -177,6 +187,7 @@ py_library(
         "default_8bit_quantize_scheme.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":default_8bit_quantize_layout_transform",
         ":default_8bit_quantize_registry",

@@ -17,6 +17,7 @@ py_binary(
     srcs = [
         "mnist_cnn.py",
     ],
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,

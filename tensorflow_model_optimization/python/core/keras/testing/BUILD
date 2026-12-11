@@ -9,6 +9,7 @@ py_library(
     testonly = 1,
     srcs = ["test_utils_mnist.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # numpy dep1,

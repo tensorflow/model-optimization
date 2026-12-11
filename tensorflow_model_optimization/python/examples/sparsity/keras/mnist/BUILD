@@ -17,6 +17,7 @@ py_binary(
     srcs = [
         "mnist_cnn.py",
     ],
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,
@@ -34,6 +35,7 @@ py_binary(
     srcs = [
         "mnist_e2e.py",
     ],
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,
@@ -50,6 +52,7 @@ py_binary(
 py_binary(
     name = "mnist_e2e_sparsity2x4",
     srcs = ["mnist_e2e_sparsity2x4.py"],
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,

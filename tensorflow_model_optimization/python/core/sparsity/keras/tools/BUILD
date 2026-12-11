@@ -15,6 +15,7 @@ py_library(
     name = "sparsity_tooling",
     srcs = ["sparsity_tooling.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # tensorflow dep1,
@@ -31,6 +32,7 @@ py_test(
     size = "medium",
     srcs = ["sparsity_tooling_test.py"],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":sparsity_tooling",
@@ -45,6 +47,7 @@ py_test(
 py_library(
     name = "evaluate_pruning_lib",
     srcs = ["evaluate_pruning.py"],
+    # type_checking = False,
     deps = [
         ":sparsity_tooling",
         # absl:app dep1,
@@ -59,6 +62,7 @@ py_binary(
     name = "evaluate_pruning",
     srcs = ["evaluate_pruning.py"],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         ":evaluate_pruning_lib",
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
@@ -69,6 +73,7 @@ py_test(
     name = "evaluate_pruning_test",
     size = "medium",
     srcs = ["evaluate_pruning_test.py"],
+    # type_checking = False,
     deps = [
         ":evaluate_pruning_lib",
         # absl/testing:parameterized dep1,
@@ -83,6 +88,7 @@ py_library(
     name = "check_sparsity_m_by_n",
     srcs = ["check_sparsity_m_by_n.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # absl:app dep1,
         # absl/flags dep1,

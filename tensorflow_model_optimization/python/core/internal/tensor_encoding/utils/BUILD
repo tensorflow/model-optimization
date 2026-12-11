@@ -14,6 +14,7 @@ py_library(
     name = "utils",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":py_utils",
@@ -25,6 +26,7 @@ py_library(
     name = "py_utils",
     srcs = ["py_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # numpy dep1,
         # six dep1,
@@ -37,6 +39,7 @@ py_test(
     name = "py_utils_test",
     size = "small",
     srcs = ["py_utils_test.py"],
+    # type_checking = False,
     deps = [
         ":py_utils",
         # absl/testing:parameterized dep1,
@@ -50,6 +53,7 @@ py_library(
     name = "tf_utils",
     srcs = ["tf_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # numpy dep1,
         # tensorflow dep1,
@@ -60,6 +64,7 @@ py_test(
     name = "tf_utils_test",
     size = "medium",
     srcs = ["tf_utils_test.py"],
+    # type_checking = False,
     deps = [
         ":tf_utils",
         # absl/testing:parameterized dep1,

@@ -14,6 +14,7 @@ py_library(
     name = "keras",
     srcs = ["__init__.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":compat",
         ":utils",
@@ -25,6 +26,7 @@ py_library(
     name = "test_utils",
     srcs = ["test_utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":compat",
         # numpy dep1,
@@ -36,6 +38,7 @@ py_library(
     name = "compat",
     srcs = ["compat.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
     ],
@@ -45,6 +48,7 @@ py_library(
     name = "utils",
     srcs = ["utils.py"],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # tensorflow dep1,
@@ -57,6 +61,7 @@ py_library(
     name = "metrics",
     srcs = ["metrics.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # python/eager:monitoring tensorflow dep2,
     ],
@@ -65,6 +70,7 @@ py_library(
 py_test(
     name = "metrics_test",
     srcs = ["metrics_test.py"],
+    # type_checking = False,
     deps = [
         ":compat",
         ":metrics",

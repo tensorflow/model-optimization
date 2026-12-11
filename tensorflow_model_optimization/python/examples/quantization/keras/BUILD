@@ -11,6 +11,7 @@ py_binary(
     srcs = [
         "mnist_cnn.py",
     ],
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # tensorflow dep1,
@@ -24,6 +25,7 @@ py_binary(
     srcs = [
         "mnist_cnn_cont_quant.py",
     ],
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # numpy dep1,

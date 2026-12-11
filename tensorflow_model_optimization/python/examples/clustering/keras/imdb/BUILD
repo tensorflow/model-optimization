@@ -19,6 +19,7 @@ py_binary(
         "imdb_lstm.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # numpy dep1,
@@ -34,6 +35,7 @@ py_binary(
         "imdb_rnn.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # numpy dep1,
@@ -49,6 +51,7 @@ py_binary(
         "imdb_gru.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # numpy dep1,
@@ -64,6 +67,7 @@ py_library(
         "imdb_utils.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/clustering/keras:cluster",
@@ -78,6 +82,7 @@ py_binary(
         "imdb_multiple_cells.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         ":imdb_utils",
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added

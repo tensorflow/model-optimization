@@ -16,6 +16,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [],
 )
 
@@ -25,6 +26,7 @@ py_library(
         "transforms.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
@@ -36,6 +38,7 @@ py_test(
     srcs = [
         "transforms_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":transforms",
@@ -50,6 +53,7 @@ py_library(
         "model_transformer.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":transforms",
@@ -63,6 +67,7 @@ py_test(
     srcs = [
         "model_transformer_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":model_transformer",

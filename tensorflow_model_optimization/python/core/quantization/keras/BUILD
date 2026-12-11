@@ -17,6 +17,7 @@ py_library(
         "__init__.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         ":quantize",  # build-cleaner: keep
         # APIs are not exposed, but still needed for internal imports.
@@ -32,6 +33,7 @@ py_library(
     name = "quant_ops",
     srcs = ["quant_ops.py"],
     # strict_deps = True,
+    # type_checking = False,
     deps = [
         # absl/logging dep1,
         # tensorflow dep1,
@@ -43,6 +45,7 @@ py_test(
     name = "quant_ops_test",
     size = "small",
     srcs = ["quant_ops_test.py"],
+    # type_checking = False,
     deps = [
         ":quant_ops",
         # absl/testing:parameterized dep1,
@@ -58,6 +61,7 @@ py_library(
         "quantizers.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quant_ops",
@@ -72,6 +76,7 @@ py_test(
     srcs = [
         "quantizers_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantizers",
@@ -90,6 +95,7 @@ py_library(
         "quantize_config.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantizers",
@@ -105,6 +111,7 @@ py_library(
         "quantize_registry.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
@@ -117,6 +124,7 @@ py_library(
         "quantize_layout_transform.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
@@ -129,6 +137,7 @@ py_library(
         "quantize_annotate.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":utils",
@@ -142,6 +151,7 @@ py_test(
     srcs = [
         "quantize_annotate_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_annotate",
@@ -159,6 +169,7 @@ py_library(
         "quantize_aware_activation.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":utils",
@@ -173,6 +184,7 @@ py_test(
     srcs = [
         "quantize_aware_activation_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_aware_activation",
@@ -192,6 +204,7 @@ py_library(
         "quantize_layer.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantizers",
@@ -207,6 +220,7 @@ py_test(
     srcs = [
         "quantize_layer_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_layer",
@@ -224,6 +238,7 @@ py_library(
         "quantize_wrapper.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_aware_activation",
@@ -241,6 +256,7 @@ py_test(
     srcs = [
         "quantize_wrapper_test.py",
     ],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_aware_activation",
@@ -260,6 +276,7 @@ py_library(
         "quantize.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize_annotate",
@@ -281,6 +298,7 @@ py_library(
 py_test(
     name = "quantize_test",
     srcs = ["quantize_test.py"],
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         ":quantize",
@@ -302,6 +320,7 @@ py_test(
 py_test(
     name = "quantize_integration_test",
     srcs = ["quantize_integration_test.py"],
+    # type_checking = False,
     deps = [
         ":quantize",
         ":quantize_config",
@@ -321,6 +340,7 @@ py_test(
     size = "enormous",
     srcs = ["quantize_models_test.py"],
     flaky = True,
+    # type_checking = False,
     deps = [
         ":quantize",
         ":utils",
@@ -336,6 +356,7 @@ py_test(
     name = "quantize_functional_test",
     size = "large",
     srcs = ["quantize_functional_test.py"],
+    # type_checking = False,
     deps = [
         ":quantize",
         ":utils",
@@ -354,6 +375,7 @@ py_library(
         "utils.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # tensorflow dep1,
@@ -367,6 +389,7 @@ py_library(
         "quantize_scheme.py",
     ],
     # strict_deps = True,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # six dep1,
