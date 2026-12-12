@@ -84,6 +84,9 @@ setup(
     cmdclass={
         'pip_pkg': InstallCommandBase,
     },
+    # The default build directory `build` clashes with the Bazel `BUILD` file
+    # in the repository root on case-insensitive file systems (e.g. macOS).
+    options={'build': {'build_base': 'build_pip'}},
     # Only pip versions 9.0.0 and higher recognize `python_requires`
     # and package must be built with setuptools >= 24.2.0.
     python_requires='>=3',
