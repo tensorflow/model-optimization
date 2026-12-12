@@ -32,6 +32,8 @@ Keras pruning API:
 
 # TensorFlow Model Optimization next release TBD
 
+ * Fix `pip install .` from source on case-insensitive file systems (e.g. macOS).
+
 # TensorFlow Model Optimization 0.8.1
 
 TFMOT 0.8.1 improves compatibility with numpy v2 and dependencies.
