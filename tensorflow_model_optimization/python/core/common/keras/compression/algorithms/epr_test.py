@@ -20,6 +20,7 @@ from absl.testing import parameterized
 import tensorflow as tf
 from tensorflow_model_optimization.python.core.common.keras.compression.algorithms import epr
 from tensorflow_model_optimization.python.core.keras.compat import keras
+from tensorflow_model_optimization.python.core.keras.testing import test_utils_mnist
 
 
 def build_model():
@@ -40,7 +41,7 @@ def build_model():
 
 
 def get_dataset():
-  (x_train, y_train), (x_test, y_test) = keras.datasets.mnist.load_data()
+  (x_train, y_train), (x_test, y_test) = test_utils_mnist.load_data()
   x_train = (x_train / 255).astype("float32")
   x_test = (x_test / 255).astype("float32")
   return (x_train, y_train), (x_test, y_test)

@@ -242,7 +242,6 @@ py_test(
 py_test(
     name = "mnist_clusterable_layer_test",
     srcs = ["mnist_clusterable_layer_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
@@ -253,13 +252,13 @@ py_test(
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
+        "//tensorflow_model_optimization/python/core/keras/testing:test_utils_mnist",
     ],
 )
 
 py_test(
     name = "mnist_clustering_test",
     srcs = ["mnist_clustering_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
@@ -268,7 +267,7 @@ py_test(
         # absl/testing:parameterized dep1,
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # tensorflow dep1,
-        "//tensorflow_model_optimization/python/core/clustering/keras/experimental:cluster",
         "//tensorflow_model_optimization/python/core/keras:compat",
+        "//tensorflow_model_optimization/python/core/keras/testing:test_utils_mnist",
     ],
 )

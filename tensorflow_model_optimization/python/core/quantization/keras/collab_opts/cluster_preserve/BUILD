@@ -81,18 +81,23 @@ py_test(
         "mnist_prune_cluster_preserve_qat_test.py",
     ],
     # strict_deps = False,
-    tags = ["requires-net:external"],
     # type_checking = False,
     visibility = ["//visibility:private"],
     deps = [
+        ":cluster_utils",
         ":default_8bit_cluster_preserve_quantize_scheme",
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
+        # numpy dep1,
         # tensorflow dep1,
+        "//tensorflow_model_optimization/python/core/clustering/keras:cluster",
+        "//tensorflow_model_optimization/python/core/clustering/keras:cluster_config",
         "//tensorflow_model_optimization/python/core/clustering/keras/experimental:cluster",
         "//tensorflow_model_optimization/python/core/keras:compat",
+        "//tensorflow_model_optimization/python/core/keras/testing:test_utils_mnist",
         "//tensorflow_model_optimization/python/core/quantization/keras:quantize",
         "//tensorflow_model_optimization/python/core/sparsity/keras:prune",
         "//tensorflow_model_optimization/python/core/sparsity/keras:pruning_callbacks",
+        "//tensorflow_model_optimization/python/core/sparsity/keras:pruning_schedule",
     ],
 )
 
