@@ -80,6 +80,7 @@ py_test(
         "default_n_bit_quantize_registry_test.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     deps = [
         ":default_n_bit_quantize_registry",
         # absl/testing:parameterized dep1,
@@ -97,6 +98,7 @@ py_library(
         "default_n_bit_transforms.py",
     ],
     # strict_deps = False,
+    # type_checking = False,
     visibility = ["//visibility:public"],
     deps = [
         # numpy dep1,
@@ -132,6 +134,7 @@ py_test(
     srcs = [
         "default_n_bit_transforms_test.py",
     ],
+    # type_checking = False,
     deps = [
         ":default_n_bit_quantize_configs",
         ":default_n_bit_transforms",
