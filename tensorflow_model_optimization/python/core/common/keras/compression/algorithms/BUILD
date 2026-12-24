@@ -27,7 +27,6 @@ py_test(
     shard_count = 4,
     tags = [
         "manual",  # TODO(b/284376360): Remove manual after resolve kokoro test deps issue.
-        "requires-net:external",
     ],
     # type_checking = True,
     deps = [
@@ -36,6 +35,7 @@ py_test(
         # google/protobuf:use_fast_cpp_protos dep1,  # Automatically added
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/keras:compat",
+        "//tensorflow_model_optimization/python/core/keras/testing:test_utils_mnist",
     ],
 )
 
@@ -54,7 +54,6 @@ py_test(
     name = "same_training_and_inference_test",
     timeout = "long",
     srcs = ["same_training_and_inference_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = True,
     deps = [
         ":same_training_and_inference",
@@ -80,7 +79,6 @@ py_test(
     name = "different_training_and_inference_test",
     timeout = "long",
     srcs = ["different_training_and_inference_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = True,
     deps = [
         ":different_training_and_inference",
@@ -106,7 +104,6 @@ py_test(
     name = "bias_only_test",
     timeout = "long",
     srcs = ["bias_only_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = True,
     deps = [
         ":bias_only",
@@ -134,7 +131,6 @@ py_library(
 py_test(
     name = "weight_clustering_test",
     srcs = ["weight_clustering_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = True,
     deps = [
         ":weight_clustering",
@@ -142,6 +138,7 @@ py_test(
         # tensorflow dep1,
         "//tensorflow_model_optimization/python/core/clustering/keras:cluster_config",
         "//tensorflow_model_optimization/python/core/keras:compat",
+        "//tensorflow_model_optimization/python/core/keras/testing:test_utils_mnist",
     ],
 )
 
@@ -160,7 +157,6 @@ py_test(
     name = "periodical_update_and_scheduling_test",
     timeout = "long",
     srcs = ["periodical_update_and_scheduling_test.py"],
-    tags = ["requires-net:external"],
     # type_checking = True,
     deps = [
         ":periodical_update_and_scheduling",

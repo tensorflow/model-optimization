@@ -44,8 +44,7 @@ def _build_model():
 
 
 def _get_dataset():
-  mnist = keras.datasets.mnist
-  (x_train, y_train), (x_test, y_test) = mnist.load_data()
+  (x_train, y_train), (x_test, y_test) = test_utils_mnist.load_data()
   x_train, x_test = x_train / 255.0, x_test / 255.0
   # Use subset of 60000 examples to keep unit test speed fast.
   x_train = x_train[0:1000]

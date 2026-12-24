@@ -68,11 +68,16 @@ def image_input_shape(img_rows=28, img_cols=28):
     return img_rows, img_cols, 1
 
 
+def load_data():
+  """Loads the MNIST dataset."""
+  return keras.datasets.mnist.load_data()
+
+
 def preprocessed_data(img_rows=28,
                       img_cols=28,
                       num_classes=10):
   """Get data for mnist training and evaluation."""
-  (x_train, y_train), (x_test, y_test) = keras.datasets.mnist.load_data()
+  (x_train, y_train), (x_test, y_test) = load_data()
 
   if keras.backend.image_data_format() == 'channels_first':
     x_train = x_train.reshape(x_train.shape[0], 1, img_rows, img_cols)
